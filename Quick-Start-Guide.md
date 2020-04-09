@@ -2,7 +2,7 @@
 
 **Step 1:** Download and install Visual Studio Community edition from **[Visual Studio](https://visualstudio.microsoft.com/downloads/)**
 
-**Step 2:** When installing Visual Studio choose to include the _workload_ **Desktop Development with C++**
+**Step 2:** When installing Visual Studio choose to include the _workloads_ **Desktop Development with C++** and **.NET Desktop Development**.
 
 **Step 3:** After installation, start Visual Studio, and from the start page choose **Clone or checkout code**
 
