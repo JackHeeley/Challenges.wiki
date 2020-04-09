@@ -1,4 +1,6 @@
 # Welcome to the Challenges wiki!
+See [Quick-Start-Guide](https://github.com/JackHeeley/Challenges/wiki/Quick-Start-Guide).
+
 This repository contains a Visual Studio solution from 2015 which I wrote in a private capacity, when I saw "challenges" being set as part of a developer recruitment initiative at my place of work. A great idea, but these challenges turned out to be too demanding to use in the selection process (they asked for too much time from the candidates). 
 
 Still I enjoyed responding to them by making this project, and the outcome has some value as a reference work. I have since upgraded it to Visual Studio 2019 Version 16.5.3, and published it as a reference work (under GNU 3.0 public license).
