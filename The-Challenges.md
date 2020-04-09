@@ -5,6 +5,7 @@ that file is and if it is a 32 or 64 bit image.
 Having these possibilities:
 
 typedef enum _EXECUTABLE_TYPE
+
 {
 	FileExeTypeNone, _or invalid exe_
 	FileExeTypeDll, _the file is a DLL_
@@ -12,7 +13,10 @@ typedef enum _EXECUTABLE_TYPE
 	FileExeTypeSys, _the file is driver_
 	FileExeTypeDosExe, _the file is a dos style executable_
 	FileExeTypeMax 
-} EXECUTABLE_TYPE,*PEXECUTABLE_TYPE;
+
+} 
+
+EXECUTABLE_TYPE,*PEXECUTABLE_TYPE;
 
 Function header: EXECUTABLE_TYPE GetFileExeType( __in PCHAR FilePath, __out PBOOLEAN *Is64BitImage);
  
