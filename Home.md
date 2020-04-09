@@ -1,7 +1,7 @@
 # Welcome to the Challenges wiki!
 This Wiki starts by describing **Challenges**. To get started more directly refer to this [Quick-Start-Guide](https://github.com/JackHeeley/Challenges/wiki/Quick-Start-Guide).
 
-This repository contains a Visual Studio solution from 2015 which I wrote in a private capacity, when I saw these "challenges" being set as part of a developer recruitment initiative at my place of work. A great idea, but the challenges actually set turned out to be too demanding to use in the selection process (they asked for too much time from the candidates). 
+This repository contains a Visual Studio solution from 2015 which I wrote in a private capacity, when I saw these "challenges" being set as part of a developer recruitment initiative at my place of work. A great idea, but the challenges actually set turned out to be too demanding to use in the selection process (they asked for too much time from candidates in an interview scenario). 
 
 Still I enjoyed responding to them by writing this code, and the outcome has some value as a reference work. I have since upgraded it to _Visual Studio 2019 Version 16.5.3_, and am now publishing (under GNU 3.0 public license) it as a reference work. 
 
