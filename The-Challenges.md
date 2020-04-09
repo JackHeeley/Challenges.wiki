@@ -1,25 +1,34 @@
-# CHALLENGE ASSIGNMENT
+# CHALLENGE ASSIGNMENT 1
 Write a function that given a file path returns the type of executable file 
 that file is and if it is a 32 or 64 bit image.
 
 Having these possibilities:
 
+Function header: 
+
+`    typedef enum _EXECUTABLE_TYPE {
 `
-    typedef enum _EXECUTABLE_TYPE {
 
-        FileExeTypeNone,   // or invalid exe
+`       FileExeTypeNone,   // or invalid exe
+`
 
-        FileExeTypeDll,    // the file is a DLL
+`       FileExeTypeDll,    // the file is a DLL
+`
 
-        FileExeTypeExe,    // the file a normal EXE file
+`        FileExeTypeExe,    // the file a normal EXE file
+`
 
-        FileExeTypeSys,    // the file is driver
+`        FileExeTypeSys,    // the file is driver
+`
 
-        FileExeTypeDosExe, // the file is a dos style executable
+`        FileExeTypeDosExe, // the file is a dos style executable
+`
 
-        FileExeTypeMax 
+`        FileExeTypeMax 
+`
 
-    } EXECUTABLE_TYPE,*PEXECUTABLE_TYPE;`
+`    } EXECUTABLE_TYPE,*PEXECUTABLE_TYPE;
+`
 
 Function header: 
 
