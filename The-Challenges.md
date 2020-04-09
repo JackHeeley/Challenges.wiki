@@ -1,4 +1,7 @@
-# CHALLENGE ASSIGNMENT 1
+# The Challenges
+The challenges that motivate this material are given below. If you have the background, and feel the challenge, try to solve them yourself and compare what you come up with with what I have done here. Plan to set aside about a 100 hours though.
+
+## CHALLENGE ASSIGNMENT 1
 Write a function that given a file path returns the type of executable file 
 that file is and if it is a 32 or 64 bit image.
 
@@ -37,7 +40,7 @@ Function header:
  
 Test the function with different file paths from Windows\system32 and Windows\system32\drivers folders and check if you were right.
 
-# Challenge Assignment 2
+## Challenge Assignment 2
 1) Write a function that takes a SID as a parameter and returns the sid as a string, the user-name and the domain name of that SID. If user-name and domain are not possible return
 only the sid as a string.You can write the code in C# but if you do I want you to use pinvoked win32 functions to manipulate SIDs.
 
