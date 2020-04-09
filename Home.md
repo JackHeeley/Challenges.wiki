@@ -12,7 +12,7 @@ Still I enjoyed responding to them by writing this code, and the outcome has som
 
 3. If you need to check and apply or **extend controls based upon authorisations** granted to subjects under the Windows security model, then the SidUtility project will also give you some tools to help you get started.
 
-4. If you are a **student**, maybe thinking about a career in **programming** or maybe **cyber security**, ... well this is _"old school"_, but that's often the best way to get started. Anybody CAN - though few will - see this as a "modelling kit" and want to build it themselves and see how it works/runs. It IS FUN to step through execution under the debugger (if you are minded that way), and you will learn something.
+4. If you are a **student**, maybe thinking about a career in **programming** or maybe **cyber security**, ... well this is _"old school"_, but that's often the best way to get started. Anybody CAN - though few will - see this as a "modelling kit" and want to build it themselves and see how it works/runs. It IS FUN to step through execution under the debugger (if you are minded that way), and you will learn something about how computers work.
 
 5. If you know c and c++ from the past, but **are a bit rusty**, then PeCoffDecoder and its unit test is a small/modest but very accessible example of what has since become known as "modern" c++. If you'd like to go further and see a more recent introduction to STL GSL and general all round good design practices, then check out [App3Dev](https://github.com/JackHeeley/App3Dev/wiki).
 
