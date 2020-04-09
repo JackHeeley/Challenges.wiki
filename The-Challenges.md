@@ -3,13 +3,14 @@ Write a function that given a file path returns the type of executable file
 that file is and if it is a 32 or 64 bit image.
 
 Having these possibilities:
+
 typedef enum _EXECUTABLE_TYPE
 {
-	FileExeTypeNone, // or invalid exe
-	FileExeTypeDll, // the file is a DLL
-	FileExeTypeExe, // the file a normal EXE file
-	FileExeTypeSys, // the file is driver
-	FileExeTypeDosExe, // the file is a dos style executable
+	FileExeTypeNone, _or invalid exe_
+	FileExeTypeDll, _the file is a DLL_
+	FileExeTypeExe, _the file a normal EXE file_
+	FileExeTypeSys, _the file is driver_
+	FileExeTypeDosExe, _the file is a dos style executable_
 	FileExeTypeMax 
 } EXECUTABLE_TYPE,*PEXECUTABLE_TYPE;
 
