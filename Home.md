@@ -8,9 +8,9 @@ Still I enjoyed responding to them by writing this code, and the outcome has som
 ## Who should use this?
 1. This is primarily help for the **Windows developer community**, but PeCoff is adopted more widely than just Windows.
 
-2. If you need to reliably identify all the various types of executable code that you might encounter running on a computer system, then the PeCoffDecoder project will give you some insight about how to go about it, and it gives you a head start.
+2. If you need to reliably **identify** all the various **types of executable code** that you might encounter running on a computer system, then the PeCoffDecoder project will give you some insight about how to go about it, and it gives you a head start.
 
-3. If you need to check and apply or extend controls based upon authorisations granted to subjects under the Windows security model, then the SidUtility project will also give you some tools to help you get started.
+3. If you need to check and apply or **extend controls based upon authorisations** granted to subjects under the Windows security model, then the SidUtility project will also give you some tools to help you get started.
 
 4. If you are a **student**, maybe thinking about a career in programming... well this is _"old school"_, but that's often the best way to get started. Anybody CAN - though few will - see this as a "modelling kit" and want to build it themselves and see how it works/runs. It IS FUN to step through execution under the debugger (if you are minded that way), and you will learn something.
 
