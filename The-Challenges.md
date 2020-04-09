@@ -7,7 +7,7 @@ Having these possibilities:
 typedef enum _EXECUTABLE_TYPE
 
 {
-	FileExeTypeNone, _or invalid exe_
+	FileExeTypeNone, // _or invalid exe_
 
 	FileExeTypeDll, _the file is a DLL_
 
