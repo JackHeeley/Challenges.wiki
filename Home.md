@@ -14,11 +14,11 @@ Still I enjoyed responding to them by making this project, and the outcome has s
 
 4. If you know c and c++ from the past, but are a bit rusty, then PeCoffDecoder and its unit test is a small/modest but very accessible example of what has since become known as "modern" c++. If you'd like to go further and see a more recent introduction to STL GSL and general all round good design practices, then check out [App3Dev](https://github.com/JackHeeley/App3Dev/wiki).
 
-5. If you know a bit of c#, but are fed-up struggling with the downward spiral of chaos arising from teams continuously "hand crafting" and extending their own bridge work to native dlls, then the SidUtility project demonstrates some simple hygiene rules/discipline, provides links that will help you write good bridging code, and keep it tidy (generally indicates how to keep your pinvokes organized and accessible).
+5. If you know a bit of c#, but are fed-up struggling with the downward spiral of chaos arising from teams continuously "hand crafting" and extending their own bridge work to native dlls, then the SidUtility project shows a way out. It demonstrates some simple hygiene rules/discipline, provides links that will help you write good bridging code, and keeps things tidy (generally indicates how to keep your pinvokes organized and accessible).
 
-6. If you aren't sure how best to do test-driven development, this solution contains a small example. It offers you a clean reusable extendable example, using (more or less) the orthodox test support from microsoft. It is good to see that native and managed code tests coexist in the same solution without that causing any tooling problems (well done the visual studio development team!).
+6. If you aren't sure how best to do test-driven development, this solution contains a small example. It offers you a clean reusable extendable example, using (more or less) the orthodox test support from Microsoft. It is good to see that native and managed code tests coexist in the same solution without that causing any tooling problems (well done the visual studio development team!).
 
-7. _utf8_assert.h_ demonstrates a way (a bridge) to extend utf8 string encoding to unit tests. This helps keep the c++ unit test write- and readability on a par with the c# tests.
+7. _utf8_assert.h_ demonstrates a way (a bridge) to extend utf8 string encoding to unit tests. This hides string encoding issues from the casual reader of unit tests, avoids a need for alertness and explicit translations when uing Microsoft's CppUnitTestFramework, and helps keep the c++ unit test write- and readability on a par with the c# tests.
 
 ## How can I find out more?
 This work is intended to be self-contained and self-explanatory. Please refer to these wiki pages, the project readme files, code and comments, for all the hints you should need. I've done my best, but of course you may still need to puzzle! 
