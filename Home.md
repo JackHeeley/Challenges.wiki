@@ -27,5 +27,5 @@ This work is intended to be self-contained and self-explanatory. Please refer to
 
 Google is you dubious friend here. - "I'm mean and pernicious, though you think I'm delicious, I'm the best you can get, have you guessed me yet? I'm the slime, oozing out from your TV set" (or in this case your video monitor). _I am the slime Frank Zappa 1973_.
 
-**HINT** Documentation folders have "logbook.txt" files that walk you through my learning process, and are a diary describing how this program was developed.
+**HINT** The Documentation folders in the downloaded projects both include "logbook.txt" files that walk you through my learning process, and are a diaries describing how these program were developed, and what I (with my bckground) had to think about and research to rise to these challenges.
 
