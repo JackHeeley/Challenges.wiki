@@ -23,7 +23,7 @@ Still I enjoyed responding to them by writing this code, and the outcome has som
 8. _utf8_assert.h_ demonstrates a way (a bridge) to extend utf8 string encoding to unit tests. This hides string encoding issues from the casual reader of unit tests, **avoids a need for alertness and explicit string translations** when using Microsoft's CppUnitTestFramework, and helps keep the c++ unit test write- and readability on a par with the c# tests.
 
 ## How can I find out more?
-This work is intended to be self-contained and self-explanatory. Please refer to these wiki pages, the project readme files, code and comments, for all the hints you should need. I've done my best, but of course you may still need to puzzle! 
+This work is intended to be self-contained and self-explanatory. Please refer to these wiki pages, the project readme files, code and comments, for all the hints you need. I've done my best, but of course you may still need to puzzle! 
 
 Google is you dubious friend here. - "I'm mean and pernicious, though you think I'm delicious, I'm the best you can get, have you guessed me yet? I'm the slime, oozing out from your TV set" (or in this case your video monitor). _I am the slime Frank Zappa 1973_.
 
