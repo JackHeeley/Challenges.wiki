@@ -8,12 +8,16 @@ typedef enum _EXECUTABLE_TYPE
 
 {
 	FileExeTypeNone, _or invalid exe_
-	FileExeTypeDll, _the file is a DLL_
-	FileExeTypeExe, _the file a normal EXE file_
-	FileExeTypeSys, _the file is driver_
-	FileExeTypeDosExe, _the file is a dos style executable_
-	FileExeTypeMax 
 
+	FileExeTypeDll, _the file is a DLL_
+
+	FileExeTypeExe, _the file a normal EXE file_
+
+	FileExeTypeSys, _the file is driver_
+
+	FileExeTypeDosExe, _the file is a dos style executable_
+
+	FileExeTypeMax 
 } 
 
 EXECUTABLE_TYPE,*PEXECUTABLE_TYPE;
