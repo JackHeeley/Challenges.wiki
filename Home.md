@@ -20,7 +20,7 @@ So I have updated it to _Visual Studio 2019 Version 16.5.3_ and am now publishin
 
 7. If you **aren't sure how best to do test-driven development**, this solution contains a small example. It offers you a clean reusable extendable example, using (more or less) the orthodox unit test support from Microsoft. It is good to see that native and managed code tests co-exist in the same solution without that causing any tooling problems (well done the visual studio development team!).
 
-8. _utf8_assert.h_ demonstrates a way (a bridge) to extend utf8 string encoding to unit tests. This hides string encoding issues from the casual reader of unit tests, **avoids a need for alertness and explicit string translations** when using Microsoft's CppUnitTestFramework, and helps keep the c++ unit test write- and readability on a par with the c# tests. If you are curious about why utf8 encoding is a good idea check out [App3Dev](https://github.com/JackHeeley/App3Dev/wiki/Home/)
+8. _utf8_assert.h_ demonstrates a way (a bridge) to extend utf8 string encoding to unit tests. This hides string encoding issues from the casual reader of unit tests, **avoids a need for alertness and explicit string translations** when using Microsoft's CppUnitTestFramework, and helps keep the c++ unit test write- and readability on a par with the c# tests. If you are curious about why utf8 encoding is a good idea check out [cross cutting issues](https://github.com/JackHeeley/App3Dev/wiki/08-Deal-with-cross-cutting-issues)
 
 ## How can I find out more?
 This work is intended to be self-contained and self-explanatory. Please refer to these wiki pages, the project readme files, code and comments, for all the hints you need. I've done my best, but of course you may still need to puzzle! 
