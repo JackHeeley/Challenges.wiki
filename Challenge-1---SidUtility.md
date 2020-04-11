@@ -7,7 +7,7 @@ There are two projects in the solution that address challenge 1, namely **SidUti
 
 **UnitTestSidUtility** provides tests for _SidUtility_ and, when running those tests, a pass result demonstrates that the challenge has been properly answered. 
 
-# Source code files
+## Source code files
 You should focus your attention on _SidUtility.cs_, so we will describe the supporting code, and then dismiss them from the discussion.
 
 **Challenges\SidUtility\Source Files **
@@ -17,9 +17,13 @@ _Advapi32.cs_ - This source acts like a partial header file to provide access to
 _Kernel32.cs_ - as above but for kernel32.dll. Low-level operating system functions for memory management and resource handling. 
 
 _Program.cs_ - this is the console application, containing the program entrypoint.
-_SidUtility.cs_ - this is where it all happens. SSe
+_SidUtility.cs_ - this is where it all happens - see below. 
 
 **Challenges\UnitTestSidUtility\Source Files**
 
 _UnitTestSidUtility.cs_ - this code provides a set of self-contained scenario based tests of the code.
+
+### SidUtility methods
+
+Rather than 
 
