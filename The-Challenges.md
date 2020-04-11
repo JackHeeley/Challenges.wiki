@@ -1,4 +1,4 @@
-The challenges that motivate this material are given below. If you have the background, and feel the challenge, you might want to try to solve them yourself. Be my guest, my logbooks record I made some encouraging progress after a few hours of research - by which I really mean _goofeling_ of course.
+The challenges that motivate this material are given below. If you have the background, and feel the challenge, you might want to try to solve them yourself. Be my guest, my logbooks record that I made some encouraging progress after a few hours of research - by which I really mean _goofeling_ of course.
 
 ## Challenge Assignment 1
 1) Write a function that takes a SID as a parameter and returns the sid as a string, the user-name and the domain name of that SID. If user-name and domain are not possible return
