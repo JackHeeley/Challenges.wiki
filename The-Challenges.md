@@ -1,4 +1,3 @@
-# The Challenges
 The challenges that motivate this material are given below. If you have the background, and feel the challenge, try to solve them yourself and compare what you come up with with what I have done here. Plan to set aside about a 100 hours though.
 
 ## Challenge Assignment 1
@@ -32,7 +31,7 @@ Now also test the function by giving the SID of a service that runs under anothe
 
 Do these tests programmatically not, hardcoding the SIDs in.
 
-## CHALLENGE ASSIGNMENT 2
+## Challenge Assignment 2
 Write a function that given a file path returns the type of executable file 
 that file is and if it is a 32 or 64 bit image.
 
