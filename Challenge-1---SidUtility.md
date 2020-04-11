@@ -16,9 +16,10 @@ _Advapi32.cs_ - This source acts like a partial header file to provide access to
 
 _Kernel32.cs_ - as above but for kernel32.dll. Low-level operating system functions for memory management and resource handling. 
 
-_Program.cs_ - this is the console application program enttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
-
-_SidUtility.cs_ - this is where it all happens.
+_Program.cs_ - this is the console application, containing the program entrypoint.
+_SidUtility.cs_ - this is where it all happens. SSe
 
 **Challenges\UnitTestSidUtility\Source Files**
-_UnitTestSidUtility.cs_
+
+_UnitTestSidUtility.cs_ - this code provides a set of self-contained scenario based tests of the code.
+
