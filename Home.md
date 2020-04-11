@@ -25,7 +25,7 @@ Still I enjoyed responding to them by writing this code, and the outcome has som
 ## How can I find out more?
 This work is intended to be self-contained and self-explanatory. Please refer to these wiki pages, the project readme files, code and comments, for all the hints you need. I've done my best, but of course you may still need to puzzle! 
 
-Google is you (dubious) friend here.
+Google is your (dubious) friend here.
 
 **HINT** The Documentation folders in the downloaded projects both include "logbook.txt" files that walk you through my learning process, and are a diaries describing how these program were developed, and what I (with my background) had to think about and research to rise to these challenges.
 
