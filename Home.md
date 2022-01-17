@@ -3,7 +3,7 @@ In a hurry? Refer to [Quick-Start-Guide](https://github.com/JackHeeley/Challenge
 
 This repository contains a Visual Studio solution from 2015 which respond to some "challenges" set by a friend. When housekeeping my archive, I marked this as a _keeper_, and while I was re-hosting it on GitHub I decided to make it public.
 
-So I have updated it to _Visual Studio 2019 Version 16.5.3_ and am now publishing it under _GNU 3.0 public license_ for your enjoyment and re-use.
+So I have updated it to _Visual Studio 2022 Version 17.0.5_ and am now publishing it under _GNU 3.0 public license_ for your enjoyment and re-use.
 
 ## Who should use this?
 1. This is primarily help for the **Windows developer community**. **PeCoff** is a de-facto standard format for executable programs over a wide range of operating systems. **SID**'s are central to implementing any role-based security on Windows. This code gives you easy and accessible examples of working with each of these concepts. 
