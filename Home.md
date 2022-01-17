@@ -27,5 +27,5 @@ This work is intended to be self-contained and self-explanatory. Please refer to
 
 Google is your (dubious) friend here.
 
-**HINT** The Documentation folders in the downloaded projects both include "logbook.txt" files that walk you through my learning process, and are a diaries describing how these program were developed, and what I (with my background) had to think about and research to rise to these challenges.
+**HINT** The Documentation folders in the downloaded projects both include "logbook.txt" files that walk you through my learning process, and are diaries describing how these program were developed, and what I (with my background) had to think about and research to rise to these challenges.
 
